@@ -1,0 +1,11 @@
+{
+ "uid": "596276d408ac40f1817bc7c1d710fa63",
+ "name": "Bicorn hat",
+ "author": "alban",
+ "username": "alban",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/bicorn-hat-596276d408ac40f1817bc7c1d710fa63",
+ "faces": 125612,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-046/596276d408ac40f1817bc7c1d710fa63.glb"
+}

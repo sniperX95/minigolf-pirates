@@ -1,0 +1,11 @@
+{
+ "uid": "f7cdefd622924116b82202e701e225f9",
+ "name": "Skull Gate",
+ "author": "Siamak Tavakoli",
+ "username": "payamtavakoli",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/skull-gate-f7cdefd622924116b82202e701e225f9",
+ "faces": 10026,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-011/f7cdefd622924116b82202e701e225f9.glb"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "coast_sand_02",
+ "name": "Coast Sand 02",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/coast_sand_02",
+ "dimensions_mm": [
+  15000,
+  15000
+ ],
+ "res": "2k"
+}

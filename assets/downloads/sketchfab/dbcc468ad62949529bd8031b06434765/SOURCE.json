@@ -1,0 +1,11 @@
+{
+ "uid": "dbcc468ad62949529bd8031b06434765",
+ "name": "Cushion Sea Star",
+ "author": "RISD Nature Lab",
+ "username": "RISDNaturelab",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/cushion-sea-star-dbcc468ad62949529bd8031b06434765",
+ "faces": 1000000,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-083/dbcc468ad62949529bd8031b06434765.glb"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "rusted_spade_01",
+ "name": "Rusted Spade 01",
+ "authors": {
+  "Blemonade": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rusted_spade_01",
+ "dimensions_mm": [
+  168.1148111820221,
+  45.56426405906677,
+  1100.9047627449036
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,11 @@
+{
+ "uid": "166ad4fc797c4289ae20e665e3b6a1d0",
+ "name": "Rock Wall Scan",
+ "author": "CommonSpence",
+ "username": "commonspence",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/rock-wall-scan-166ad4fc797c4289ae20e665e3b6a1d0",
+ "faces": 2318142,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-088/166ad4fc797c4289ae20e665e3b6a1d0.glb"
+}

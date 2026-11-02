@@ -1,0 +1,11 @@
+{
+ "uid": "4691fa1b881b4d43936b706f18dba169",
+ "name": "Kraken v2",
+ "author": "lawtrigg",
+ "username": "lawtrigg",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/kraken-v2-4691fa1b881b4d43936b706f18dba169",
+ "faces": 31340,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-098/4691fa1b881b4d43936b706f18dba169.glb"
+}

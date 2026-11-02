@@ -1,0 +1,15 @@
+{
+ "id": "rock_boulder_dry",
+ "name": "Rock Boulder Dry",
+ "authors": {
+  "Dimitrios Savva": "Photography",
+  "Rico Cilliers": "Processing"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_boulder_dry",
+ "dimensions_mm": [
+  1799.9999523162842,
+  1800.0001907348633
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "antique_estoc",
+ "name": "Antique Estoc",
+ "authors": {
+  "James Ray Cock": "Texturing",
+  "Ulan Cabanilla": "modeling"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/antique_estoc",
+ "dimensions_mm": [
+  371.5190589427948,
+  149.09707754850388,
+  1492.3794567584991
+ ],
+ "res": "2k"
+}

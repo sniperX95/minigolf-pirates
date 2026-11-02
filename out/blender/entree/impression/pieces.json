@@ -1,0 +1,105 @@
+{
+ "dpi": 80,
+ "visuel_mm": [
+  -970,
+  0,
+  970,
+  2650
+ ],
+ "fond_perdu_mm": 50,
+ "sous_relief_mm": 40,
+ "maitre": "16-entree_visuel-entier_2040x2750mm.jpg",
+ "maitre_neon": "16-entree_visuel-entier_2040x2750mm_neon.tif",
+ "pieces": [
+  {
+   "nom": "battant-gauche",
+   "type": "battant",
+   "fichier": "16-entree_battant-gauche_960x2160mm.jpg",
+   "neon": "16-entree_battant-gauche_960x2160mm_neon.tif",
+   "visible_mm": [
+    -900,
+    0,
+    0,
+    2100
+   ],
+   "image_mm": [
+    -930,
+    30,
+    -30,
+    2130
+   ]
+  },
+  {
+   "nom": "battant-droit",
+   "type": "battant",
+   "fichier": "16-entree_battant-droit_960x2160mm.jpg",
+   "neon": "16-entree_battant-droit_960x2160mm_neon.tif",
+   "visible_mm": [
+    0,
+    900,
+    0,
+    2100
+   ],
+   "image_mm": [
+    -30,
+    930,
+    -30,
+    2130
+   ]
+  },
+  {
+   "nom": "cadre-gauche",
+   "type": "cadre",
+   "fichier": "16-entree_cadre-gauche_130x2110mm.jpg",
+   "neon": "16-entree_cadre-gauche_130x2110mm_neon.tif",
+   "visible_mm": [
+    -970,
+    -900,
+    0,
+    2100
+   ],
+   "image_mm": [
+    -1010,
+    -880,
+    0,
+    2110
+   ]
+  },
+  {
+   "nom": "cadre-droit",
+   "type": "cadre",
+   "fichier": "16-entree_cadre-droit_130x2110mm.jpg",
+   "neon": "16-entree_cadre-droit_130x2110mm_neon.tif",
+   "visible_mm": [
+    900,
+    970,
+    0,
+    2100
+   ],
+   "image_mm": [
+    880,
+    1010,
+    0,
+    2110
+   ]
+  },
+  {
+   "nom": "haut",
+   "type": "haut",
+   "fichier": "16-entree_haut_2020x590mm.jpg",
+   "neon": "16-entree_haut_2020x590mm_neon.tif",
+   "visible_mm": [
+    -970,
+    970,
+    2100,
+    2650
+   ],
+   "image_mm": [
+    -1010,
+    1010,
+    2090,
+    2680
+   ]
+  }
+ ]
+}

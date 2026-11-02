@@ -1,0 +1,11 @@
+{
+ "uid": "05360cf92138434d87fddbf5d504d8a1",
+ "name": "Tricorn",
+ "author": "BenjaminHuguenin",
+ "username": "BenjaminHuguenin",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/tricorn-05360cf92138434d87fddbf5d504d8a1",
+ "faces": 3868,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-082/05360cf92138434d87fddbf5d504d8a1.glb"
+}

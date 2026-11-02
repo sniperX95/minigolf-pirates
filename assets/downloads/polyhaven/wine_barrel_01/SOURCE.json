@@ -1,0 +1,15 @@
+{
+ "id": "wine_barrel_01",
+ "name": "Wine Barrel 01",
+ "authors": {
+  "James Ray Cock": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/wine_barrel_01",
+ "dimensions_mm": [
+  741.9015169143677,
+  756.035715341568,
+  871.2633550167084
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "wood_floor_deck",
+ "name": "Wood Floor Deck",
+ "authors": {
+  "Dimitrios Savva": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/wood_floor_deck",
+ "dimensions_mm": [
+  1799.9999523162842,
+  1799.9999523162842
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "wooden_candlestick",
+ "name": "Wooden Candlestick",
+ "authors": {
+  "Josh Dean": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/wooden_candlestick",
+ "dimensions_mm": [
+  98.3029305934906,
+  99.87897053360939,
+  219.74407136440277
+ ],
+ "res": "2k"
+}

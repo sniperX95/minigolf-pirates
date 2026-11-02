@@ -1,0 +1,16 @@
+{
+ "id": "cannon_01",
+ "name": "Cannon 01",
+ "authors": {
+  "Yann Kervran": "Rigging",
+  "James Ray Cock": "Modeling & Texturing"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/cannon_01",
+ "dimensions_mm": [
+  1233.32679271698,
+  2302.3523092269897,
+  786.8735939264297
+ ],
+ "res": "2k"
+}

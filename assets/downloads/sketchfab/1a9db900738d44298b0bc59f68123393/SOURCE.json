@@ -1,0 +1,11 @@
+{
+ "uid": "1a9db900738d44298b0bc59f68123393",
+ "name": "Skull downloadable",
+ "author": "martinjario",
+ "username": "martinjario",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/skull-downloadable-1a9db900738d44298b0bc59f68123393",
+ "faces": 31016,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-112/1a9db900738d44298b0bc59f68123393.glb"
+}

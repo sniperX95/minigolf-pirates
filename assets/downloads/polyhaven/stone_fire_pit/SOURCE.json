@@ -1,0 +1,15 @@
+{
+ "id": "stone_fire_pit",
+ "name": "Stone Fire Pit",
+ "authors": {
+  "Sebastian Platen": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/stone_fire_pit",
+ "dimensions_mm": [
+  1448.4962224960327,
+  1433.234453201294,
+  388.32607865333557
+ ],
+ "res": "2k"
+}

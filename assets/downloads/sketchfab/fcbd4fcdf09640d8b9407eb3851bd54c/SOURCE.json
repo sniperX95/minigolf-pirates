@@ -1,0 +1,11 @@
+{
+ "uid": "fcbd4fcdf09640d8b9407eb3851bd54c",
+ "name": "Parrot statue",
+ "author": "Lassi Kaukonen",
+ "username": "thesidekick",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/parrot-statue-fcbd4fcdf09640d8b9407eb3851bd54c",
+ "faces": 137578,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-076/fcbd4fcdf09640d8b9407eb3851bd54c.glb"
+}

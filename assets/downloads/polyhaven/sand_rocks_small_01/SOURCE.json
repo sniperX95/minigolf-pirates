@@ -1,0 +1,16 @@
+{
+ "id": "sand_rocks_small_01",
+ "name": "Sand Rocks Small 01",
+ "authors": {
+  "Rob Tuytel": "Photography, processing",
+  "Rico Cilliers": "cleanup"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/sand_rocks_small_01",
+ "dimensions_mm": [
+  4626.639604568481,
+  3884.438395500183,
+  536.2379923462868
+ ],
+ "res": "2k"
+}

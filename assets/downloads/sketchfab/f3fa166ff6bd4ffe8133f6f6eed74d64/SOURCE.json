@@ -1,0 +1,11 @@
+{
+ "uid": "f3fa166ff6bd4ffe8133f6f6eed74d64",
+ "name": "seagull v1",
+ "author": "Julian Johnson-Mortimer",
+ "username": "FreddyFoxFreddy",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/seagull-v1-f3fa166ff6bd4ffe8133f6f6eed74d64",
+ "faces": 224344,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-130/f3fa166ff6bd4ffe8133f6f6eed74d64.glb"
+}

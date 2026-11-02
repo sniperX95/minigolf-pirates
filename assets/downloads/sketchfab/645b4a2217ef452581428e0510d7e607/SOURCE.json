@@ -1,0 +1,11 @@
+{
+ "uid": "645b4a2217ef452581428e0510d7e607",
+ "name": "Starfish",
+ "author": "Ian Christopher",
+ "username": "ianchrisjohn",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/starfish-645b4a2217ef452581428e0510d7e607",
+ "faces": 203890,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-136/645b4a2217ef452581428e0510d7e607.glb"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "old_wood_floor",
+ "name": "Old Wood Floor",
+ "authors": {
+  "Guillaume Monsergent": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/old_wood_floor",
+ "dimensions_mm": [
+  3000,
+  3000
+ ],
+ "res": "2k"
+}

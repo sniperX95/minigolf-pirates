@@ -1,0 +1,14 @@
+{
+ "id": "rock_surface",
+ "name": "Rock Surface",
+ "authors": {
+  "Amal Kumar": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_surface",
+ "dimensions_mm": [
+  2000,
+  2000
+ ],
+ "res": "2k"
+}

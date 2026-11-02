@@ -1,0 +1,15 @@
+{
+ "id": "rock_pitted_mossy",
+ "name": "Rock Pitted Mossy",
+ "authors": {
+  "Dimitrios Savva": "Photography",
+  "Rico Cilliers": "Processing"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_pitted_mossy",
+ "dimensions_mm": [
+  1000,
+  1000
+ ],
+ "res": "2k"
+}

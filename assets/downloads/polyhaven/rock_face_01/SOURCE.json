@@ -1,0 +1,15 @@
+{
+ "id": "rock_face_01",
+ "name": "Rock Face 01",
+ "authors": {
+  "Dario Barresi": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_face_01",
+ "dimensions_mm": [
+  7108.232021331787,
+  5624.304533004761,
+  4980.4371148347855
+ ],
+ "res": "2k"
+}

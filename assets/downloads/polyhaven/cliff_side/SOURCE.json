@@ -1,0 +1,16 @@
+{
+ "id": "cliff_side",
+ "name": "Cliff Side",
+ "authors": {
+  "James Ray Cock": "Photography",
+  "Jenelle van Heerden": "Processing",
+  "Dario Barresi": "Photography"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/cliff_side",
+ "dimensions_mm": [
+  1830.0000429153442,
+  1830.0000429153442
+ ],
+ "res": "2k"
+}

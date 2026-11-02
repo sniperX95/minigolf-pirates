@@ -1,0 +1,14 @@
+{
+ "id": "mossy_rock",
+ "name": "Mossy Rock",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/mossy_rock",
+ "dimensions_mm": [
+  3000,
+  3000
+ ],
+ "res": "2k"
+}

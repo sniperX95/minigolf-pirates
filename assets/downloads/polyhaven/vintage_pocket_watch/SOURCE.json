@@ -1,0 +1,15 @@
+{
+ "id": "vintage_pocket_watch",
+ "name": "Vintage Pocket Watch",
+ "authors": {
+  "Tal Swicegood": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/vintage_pocket_watch",
+ "dimensions_mm": [
+  62.12473474442959,
+  13.73840169981122,
+  80.40584810078144
+ ],
+ "res": "2k"
+}

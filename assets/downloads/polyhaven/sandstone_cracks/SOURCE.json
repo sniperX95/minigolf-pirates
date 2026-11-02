@@ -1,0 +1,14 @@
+{
+ "id": "sandstone_cracks",
+ "name": "Sandstone Cracks",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/sandstone_cracks",
+ "dimensions_mm": [
+  2000,
+  2000
+ ],
+ "res": "2k"
+}

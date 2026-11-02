@@ -1,0 +1,15 @@
+{
+ "id": "rock_boulder_cracked",
+ "name": "Rock Boulder Cracked",
+ "authors": {
+  "Dario Barresi": "Processing",
+  "Dimitrios Savva": "Photography"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_boulder_cracked",
+ "dimensions_mm": [
+  1389.9999856948853,
+  1390.0001049041748
+ ],
+ "res": "2k"
+}

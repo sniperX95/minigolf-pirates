@@ -1,0 +1,15 @@
+{
+ "id": "modular_wooden_pier",
+ "name": "Modular Wooden Pier",
+ "authors": {
+  "Rico Cilliers": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/modular_wooden_pier",
+ "dimensions_mm": [
+  3101.5628576278687,
+  19026.371479034424,
+  7515.67667722702
+ ],
+ "res": "2k"
+}

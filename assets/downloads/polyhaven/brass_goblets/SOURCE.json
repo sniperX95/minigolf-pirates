@@ -1,0 +1,15 @@
+{
+ "id": "brass_goblets",
+ "name": "Brass Goblets",
+ "authors": {
+  "Tina": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/brass_goblets",
+ "dimensions_mm": [
+  453.39466631412506,
+  297.6139709353447,
+  273.377850651741
+ ],
+ "res": "2k"
+}

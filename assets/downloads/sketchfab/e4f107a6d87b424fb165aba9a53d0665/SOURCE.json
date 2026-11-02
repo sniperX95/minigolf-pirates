@@ -1,0 +1,11 @@
+{
+ "uid": "e4f107a6d87b424fb165aba9a53d0665",
+ "name": "Great White Shark",
+ "author": "Mateus Schwaab",
+ "username": "Mehrus",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/great-white-shark-e4f107a6d87b424fb165aba9a53d0665",
+ "faces": 5966,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-111/e4f107a6d87b424fb165aba9a53d0665.glb"
+}

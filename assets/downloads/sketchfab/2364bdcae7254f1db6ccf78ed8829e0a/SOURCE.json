@@ -1,0 +1,11 @@
+{
+ "uid": "2364bdcae7254f1db6ccf78ed8829e0a",
+ "name": "Great White Shark",
+ "author": "zak",
+ "username": "kitchz",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/great-white-shark-2364bdcae7254f1db6ccf78ed8829e0a",
+ "faces": 42687,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-010/2364bdcae7254f1db6ccf78ed8829e0a.glb"
+}

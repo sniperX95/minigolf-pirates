@@ -1,0 +1,11 @@
+{
+ "uid": "eedf3a271ae742129282ff74ab8603f9",
+ "name": "Parrot",
+ "author": "SDPM Esare",
+ "username": "sdpm",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/parrot-eedf3a271ae742129282ff74ab8603f9",
+ "faces": 36522,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-043/eedf3a271ae742129282ff74ab8603f9.glb"
+}

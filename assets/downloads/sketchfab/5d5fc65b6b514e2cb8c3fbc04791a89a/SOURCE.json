@@ -1,0 +1,11 @@
+{
+ "uid": "5d5fc65b6b514e2cb8c3fbc04791a89a",
+ "name": "Shark",
+ "author": "AndrejKrebs",
+ "username": "AndrejKrebs",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/shark-5d5fc65b6b514e2cb8c3fbc04791a89a",
+ "faces": 13804,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-030/5d5fc65b6b514e2cb8c3fbc04791a89a.glb"
+}

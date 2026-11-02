@@ -1,0 +1,14 @@
+{
+ "id": "lichen_rock",
+ "name": "Lichen Rock",
+ "authors": {
+  "Rico Cilliers": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/lichen_rock",
+ "dimensions_mm": [
+  2000,
+  2000
+ ],
+ "res": "2k"
+}

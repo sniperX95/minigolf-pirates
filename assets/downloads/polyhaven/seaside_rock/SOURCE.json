@@ -1,0 +1,14 @@
+{
+ "id": "seaside_rock",
+ "name": "Seaside Rock",
+ "authors": {
+  "Dimitrios Savva": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/seaside_rock",
+ "dimensions_mm": [
+  2000,
+  2000
+ ],
+ "res": "2k"
+}

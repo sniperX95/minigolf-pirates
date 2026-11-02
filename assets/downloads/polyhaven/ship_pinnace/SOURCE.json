@@ -1,0 +1,18 @@
+{
+ "id": "ship_pinnace",
+ "name": "Ship Pinnace",
+ "authors": {
+  "James Ray Cock": "model, textures, cleanup",
+  "Rico Cilliers": "sails model, textures",
+  "Nicolò Zubbini": "original model",
+  "Yann Kervran": "Rigging"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/ship_pinnace",
+ "dimensions_mm": [
+  9606.00757598877,
+  39788.970947265625,
+  32575.069665908813
+ ],
+ "res": "2k"
+}

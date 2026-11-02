@@ -1,0 +1,15 @@
+{
+ "id": "tree_stump_01",
+ "name": "Tree Stump 01",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/tree_stump_01",
+ "dimensions_mm": [
+  1425.5504608154297,
+  1590.3143286705017,
+  572.6675391197205
+ ],
+ "res": "2k"
+}

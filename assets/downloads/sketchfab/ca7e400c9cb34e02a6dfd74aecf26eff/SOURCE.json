@@ -1,0 +1,11 @@
+{
+ "uid": "ca7e400c9cb34e02a6dfd74aecf26eff",
+ "name": "Kraken",
+ "author": "fld",
+ "username": "fieldfly3r",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/kraken-ca7e400c9cb34e02a6dfd74aecf26eff",
+ "faces": 198226,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-115/ca7e400c9cb34e02a6dfd74aecf26eff.glb"
+}

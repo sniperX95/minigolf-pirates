@@ -1,0 +1,15 @@
+{
+ "id": "Barrel_01",
+ "name": "Barrel_01",
+ "authors": {
+  "Jorge Camacho": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/Barrel_01",
+ "dimensions_mm": [
+  563.0351305007935,
+  563.0352199077606,
+  880.0000050105155
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,11 @@
+{
+ "uid": "ba482cf822e84d11950924b79ea8ed5b",
+ "name": "King Crab",
+ "author": "Auckland Museum",
+ "username": "aucklandmuseum",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/king-crab-ba482cf822e84d11950924b79ea8ed5b",
+ "faces": 257164,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-125/ba482cf822e84d11950924b79ea8ed5b.glb"
+}

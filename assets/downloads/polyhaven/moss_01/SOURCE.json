@@ -1,0 +1,15 @@
+{
+ "id": "moss_01",
+ "name": "Moss 01",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/moss_01",
+ "dimensions_mm": [
+  838.9523178339005,
+  300.28730630874634,
+  298.94982278347015
+ ],
+ "res": "2k"
+}

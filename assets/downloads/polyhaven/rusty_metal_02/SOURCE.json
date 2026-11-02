@@ -1,0 +1,14 @@
+{
+ "id": "rusty_metal_02",
+ "name": "Rusty Metal 02",
+ "authors": {
+  "Rob Tuytel": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rusty_metal_02",
+ "dimensions_mm": [
+  1000,
+  1000
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,11 @@
+{
+ "uid": "afe3221922ef4bdbb0cb25a2656e1afb",
+ "name": "Coconut",
+ "author": "matousekfoto",
+ "username": "matousekfoto",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/coconut-afe3221922ef4bdbb0cb25a2656e1afb",
+ "faces": 40000,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-046/afe3221922ef4bdbb0cb25a2656e1afb.glb"
+}

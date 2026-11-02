@@ -1,0 +1,15 @@
+{
+ "id": "rust_coarse_01",
+ "name": "Rust Coarse 01",
+ "authors": {
+  "Dimitrios Savva": "Photography",
+  "Rico Cilliers": "Processing"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rust_coarse_01",
+ "dimensions_mm": [
+  2199.9998092651367,
+  2200.000286102295
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "dark_wood",
+ "name": "Dark Wood",
+ "authors": {
+  "Dario Barresi": "Baking",
+  "Dimitrios Savva": "Photography",
+  "Rico Cilliers": "Tiling"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/dark_wood",
+ "dimensions_mm": [
+  2000,
+  2000
+ ],
+ "res": "2k"
+}

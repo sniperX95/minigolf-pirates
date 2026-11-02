@@ -1,0 +1,15 @@
+{
+ "id": "pocket_watch",
+ "name": "Pocket Watch",
+ "authors": {
+  "PierreB3D": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/pocket_watch",
+ "dimensions_mm": [
+  57.678161188960075,
+  15.626686625182629,
+  75.5948256701231
+ ],
+ "res": "2k"
+}

@@ -1,0 +1,26 @@
+node_modules/
+__pycache__/
+*.pyc
+*.bak
+*.blend1
+*.log
+.env*
+
+# Modèles et textures de bibliothèque : lourds et retéléchargeables depuis leur source.
+# Les dossiers portent l'identifiant du modèle, les fiches .json gardent le reste.
+assets/downloads/sketchfab/**
+!assets/downloads/sketchfab/**/
+!assets/downloads/sketchfab/**/*.json
+assets/downloads/polyhaven/**
+!assets/downloads/polyhaven/**/
+!assets/downloads/polyhaven/**/*.json
+!assets/downloads/polyhaven/**/*.gltf
+assets/downloads/objaverse/
+
+# Essais et versions retirées : les images des pièces livrées restent, pas celles-ci.
+out/anciens/
+out/candidats-requin/
+out/blender-test/
+out/blender-retirees/**/*.png
+out/blender-retirees/**/*.jpg
+out/blender-retirees/**/*.tif

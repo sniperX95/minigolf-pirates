@@ -1,0 +1,11 @@
+{
+ "uid": "4de7b96a351a4a35b1b6e5415277ff07",
+ "name": "Skeleton",
+ "author": "Diego Luján García",
+ "username": "diegoluga",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/skeleton-4de7b96a351a4a35b1b6e5415277ff07",
+ "faces": 378572,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-149/4de7b96a351a4a35b1b6e5415277ff07.glb"
+}

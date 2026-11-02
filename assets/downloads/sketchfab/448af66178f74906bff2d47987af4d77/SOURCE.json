@@ -1,0 +1,11 @@
+{
+ "uid": "448af66178f74906bff2d47987af4d77",
+ "name": "Mermaid",
+ "author": "Moshe Caine",
+ "username": "moshecaine",
+ "license": "CC Attribution",
+ "license_slug": "by",
+ "page": "https://sketchfab.com/3d-models/mermaid-448af66178f74906bff2d47987af4d77",
+ "faces": 655738,
+ "via": "Objaverse 1.0, huggingface.co/datasets/allenai/objaverse/glbs/000-002/448af66178f74906bff2d47987af4d77.glb"
+}

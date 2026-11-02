@@ -1,0 +1,16 @@
+{
+ "id": "rock_face_02",
+ "name": "Rock Face 02",
+ "authors": {
+  "Dario Barresi": "All",
+  "Rico Cilliers": "processing"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/rock_face_02",
+ "dimensions_mm": [
+  4870.411515235901,
+  3472.859501838684,
+  4734.235167503357
+ ],
+ "res": "2k"
+}

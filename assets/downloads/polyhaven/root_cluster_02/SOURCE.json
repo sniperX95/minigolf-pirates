@@ -1,0 +1,15 @@
+{
+ "id": "root_cluster_02",
+ "name": "Root Cluster 02",
+ "authors": {
+  "Jenelle van Heerden": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/root_cluster_02",
+ "dimensions_mm": [
+  2382.428765296936,
+  2705.4203748703003,
+  198.60657304525375
+ ],
+ "res": "2k"
+}

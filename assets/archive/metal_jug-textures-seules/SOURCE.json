@@ -1,0 +1,15 @@
+{
+ "id": "metal_jug",
+ "name": "Metal Jug",
+ "authors": {
+  "Anzor Lezhava": "All"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/metal_jug",
+ "dimensions_mm": [
+  196.82172685861588,
+  195.4544335603714,
+  287.5497347122291
+ ],
+ "res": "2k"
+}

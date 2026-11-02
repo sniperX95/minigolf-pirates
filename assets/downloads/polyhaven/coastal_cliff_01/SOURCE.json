@@ -1,0 +1,16 @@
+{
+ "id": "coastal_cliff_01",
+ "name": "Coastal Cliff 01",
+ "authors": {
+  "Rob Tuytel": "Photography, processing",
+  "Rico Cilliers": "cleanup"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/coastal_cliff_01",
+ "dimensions_mm": [
+  91979.95376586914,
+  10966.708660125732,
+  10329.669952392578
+ ],
+ "res": "2k"
+}

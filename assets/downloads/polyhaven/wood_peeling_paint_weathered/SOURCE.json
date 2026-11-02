@@ -1,0 +1,15 @@
+{
+ "id": "wood_peeling_paint_weathered",
+ "name": "Wood Peeling Paint Weathered",
+ "authors": {
+  "Rob Tuytel": "Processing",
+  "Dimitrios Savva": "Photography"
+ },
+ "license": "CC0 1.0",
+ "page": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+ "dimensions_mm": [
+  761.9999647140503,
+  762.0000243186951
+ ],
+ "res": "2k"
+}
